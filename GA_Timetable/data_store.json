@@ -1,0 +1,61 @@
+{
+  "active_class": "Class A",
+  "classes": {
+    "Class A": {
+      "courses": [
+        {
+          "code": "CS101",
+          "name": "Intro to CS"
+        },
+        {
+          "code": "MA101",
+          "name": "Discrete Math"
+        },
+        {
+          "code": "NW101",
+          "name": "Computer Networks"
+        },
+        {
+          "code": "AI101",
+          "name": "Intro to AI"
+        },
+        {
+          "code": "SE101",
+          "name": "Software Engineering"
+        },
+        {
+          "code": "CS417",
+          "name": "AI"
+        }
+      ],
+      "global_forbidden": [
+        "Fri Evening"
+      ],
+      "course_forbidden": {
+        "MA101": [
+          "Mon Evening"
+        ],
+        "CS417": [
+          "Fri Evening"
+        ]
+      },
+      "fixed_assignments": {},
+      "soft_weights": {
+        "prefer_morning": 4,
+        "avoid_evening": 3,
+        "avoid_consecutive": 6,
+        "spread_days": 2
+      },
+      "hard_penalty": 10000,
+      "ga_params": {
+        "population_size": 80,
+        "generations": 250,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.25,
+        "tournament_k": 3,
+        "elitism": 2,
+        "seed": 42
+      }
+    }
+  }
+}
